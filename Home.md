@@ -1,3 +1,6 @@
-Welcome to KeyDuino wiki!
+## Welcome to KeyDuino wiki!
 
 You will hopefully find here anything you need to know about your KeyDuino.
+
+## Summary
+* [KeyDuino library](https://github.com/CITCEuraRFID/KeyDuino/wiki/KeyDuino-library)
