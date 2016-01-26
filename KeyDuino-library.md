@@ -1,6 +1,7 @@
 ## About the library
 
-Official KeyDuino library is developed by CITC EuraRFID, and based on [Adafruit_NFCShield_I2C](https://github.com/adafruit/Adafruit_NFCShield_I2C), with improvements by [Seeed Studio](https://github.com/Seeed-Studio/PN532), and HSU(High Speed Uart) driver added by [Elechouse](https://github.com/elechouse/PN532).
+Official KeyDuino library is developed by CITC EuraRFID, and based on [Adafruit_NFCShield_I2C](https://github.com/adafruit/Adafruit_NFCShield_I2C), with improvements by [Seeed Studio](https://github.com/Seeed-Studio/PN532), and HSU(High Speed Uart) driver added by [Elechouse](https://github.com/elechouse/PN532).  
+NDEF library is provided by [Don](https://github.com/don/NDEF) and installed separately (see below).
 
 ## Installing the library
 
