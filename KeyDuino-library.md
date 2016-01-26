@@ -9,3 +9,11 @@ First, download the ZIP archive and extract it, or clone the repository.
 Inside KeyDuino main folder, you will find a KeyDuino subfolder, that you need to copy in your Arduino/libraries folder.
 
 Once the library is installed, you can try the examples in your Arduino IDE by clicking on File > Examples > KeyDuino.
+
+## Dependencies
+
+To use some of the examples, as well as to implements your own projects, you will the NDEF library.  
+NDEF, for NFC Data Exchange Format, is NFC Forum standardized protocol to write NFC messages on tags.  
+KeyDuino library will work with [Don's NDEF library](https://github.com/don/NDEF) without any modification to do.  
+You just have to download the library and put it in your Arduino libraries folder.  
+Once this is done, KeyDuino examples using NDEF library will be functional.  
