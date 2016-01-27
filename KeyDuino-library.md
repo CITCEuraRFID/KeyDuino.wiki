@@ -18,3 +18,5 @@ NDEF, for NFC Data Exchange Format, is NFC Forum's standardized protocol to writ
 KeyDuino library will work with [Don's NDEF library](https://github.com/don/NDEF) without any modification to do.  
 You just have to download the library and put it in your Arduino libraries folder.  
 Once this is done, KeyDuino examples using NDEF library will be functional.  
+
+Please note that by default, NDEF library examples will probably not work. We've integrated some of them in KeyDuino library with needed modifications, and you can do the same for the rest of examples you need.  
