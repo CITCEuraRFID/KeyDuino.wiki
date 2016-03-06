@@ -49,4 +49,6 @@ Once again, if you have feedback about these technologies, we would be really gl
 
 Guess what ? Same thing goes for Android smartphones!
 
-There are a lot of different smartphones, each of them using different contactless chipset. That means that they don't support the same technologies. For example, the old version of Samsung Nexus 7 tablet was great in terms of NFC compatibility. Their newer version however, doesn't support Mifare Classic technology. This is because they changed the NFC chipset in the tablet. Thus, their is nothing we can do to solve that.
+There are a lot of different smartphones, each of them using different contactless chipset. That means that they don't support the same technologies. For example, the old version of Samsung Nexus 7 tablet was great in terms of NFC compatibility. Their newer version however, doesn't support Mifare Classic technology. This is because they changed the NFC chipset in the tablet.  
+
+So you might experience problems when trying peer to peer communication with KeyDuino. It is possible that it won't work with your smartphone. We are really really sorry for that, and trying to see what we can do ; but for the moment, their is nothing we know of to solve that.
