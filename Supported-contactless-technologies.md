@@ -28,13 +28,17 @@ The above point enlists all the technologies you would theoretically be able to 
 
 That being said, it will not be so easy. It never is!  
 
+### Mifare Classic tags
+
+Mifare Classic (like Mifare 1K) are one of the classical tags you will find in RFID world. To ease the learning with this technology, we developped a small class named "MifareClassicKeyDuino" which is a simpler version of the KeyDuino class. It allows fast hands-on approach and learning.
+
 ### ISO/IEC 14443-B tags
 
 The library that we supply to use for KeyDuino is based on diverse developments, starting with Adafruit PN532 lib. At the moment, nobody developed a support for ISO/IEC 14443-B tags, like Calypso technology (mostly used in Europe for public transport cards).  
 
-What that means is you CAN communicate with a 14443-B card. If you send the right commands with the right settings from your KeyDuino, the card should respond. However, the library does not provide, for the moment, any function to do that.  
+We finally developed an implementation for this. It is currently a "test" version, but it works. Hence you can communicate with type B cards. To try it, we provide you the "apdu_exchange" example, which can work with type A cards too, if you set the right parameters.  
 
-If you want to do it, you will have to fully implement the protocol by yourself. That is, taking the ISO/IEC 14443-B description, follow it, and implement the whole procedure. If you do it, or at least are trying to do it, please tell us. We would be really glad to add it to our library.
+Please give us feedback if you try this, it would be really helpful for us to improve your experience.  
 
 ### Tags ... tags everywhere
 
